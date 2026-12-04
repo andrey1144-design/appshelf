@@ -1,0 +1,18 @@
+# ЗАГОТОВКА. Cloudflare Worker ещё не развёрнут и не подключён к приложению.
+name = "appshelf-api"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+# Раскомментируйте после создания ресурсов в панели Cloudflare:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "appshelf"
+# database_id = "<ID базы>"
+#
+# [[r2_buckets]]
+# binding = "IPA_BUCKET"
+# bucket_name = "appshelf-ipa"
+#
+# [[queues.producers]]
+# binding = "JOBS"
+# queue = "appshelf-jobs"
